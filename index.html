@@ -3,9 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Módulo 1 - Primeiros passos com HTML</title>
 </head>
 <body>
+    <h1>Módulo 1 - Primeiros passos com HTML</h1>
+    <hr />
+
+    <h2>Índice</h2>
+    <ul>
+        <li><a href="#historia-dos-computadores">História dos Computadores</a></li>
+        <li><a href="#clients">O que são <i>Clients</i></a></li>
+        <li><a href="#servers">O que são <i>Servers</i></a></li>
+        <li><a href="#estrutura-html">Como é uma estrutura básica de um HTML</a></li>
+        <li><a href="#li-lo">Entendendo a diferença entre listas ordenadas e não ordenadas</a></li>
+        <li><a href="#referencias">Links de referências</a></li>
+    </ul>
+
+    <h2 id="historia-dos-computadores">História dos Computadores</h2>
+        <p>A história dos computadores começou na Antiguidade com instrumentos mecânicos de cálculo, como o ábaco, e evoluiu por meio de cinco grandes gerações tecnológicas até chegar à inteligência artificial e à computação em nuvem.</p>
+        <h3>Antes dos Computadores Eletrônicos (Pré-História)</h3>
+            <ul>
+                <li><strong>Antiguidade (Ábaco):</strong> Surgiu por volta do século V a.C. na China como a primeira ferramenta mecânica para agilizar somas e subtrações.</li>
+                <li><strong>Século XVII (Calculadoras Mecânicas):</strong> Blaise Pascal criou a Pascalina (1642) usando engrenagens. Décadas depois, Gottfried Leibniz desenvolveu uma calculadora capaz de multiplicar e dividir, além de formalizar o sistema binário moderno.</li>
+                <li><strong>Século XIX (Programação e Conceito Moderno):</strong>  Joseph-Marie Jacquard criou um tear controlado por cartões perfurados (1801). Em seguida, Charles Babbage projetou a Máquina Analítica (considerada o projeto base do computador moderno), e Ada Lovelace escreveu o primeiro algoritmo da história para essa máquina.</li>
+                <li><strong>Década de 1930–1940 (Bases Teóricas e Segunda Guerra):</strong>  Alan Turing formalizou o conceito teórico de computação universal. Durante a guerra, surgiram máquinas eletromecânicas e eletrônicas voltadas para cálculos balísticos e quebra de códigos, como o Colossus e o Mark I.</li>
+            </ul>
+        
+        <h3>As 5 Gerações dos Computadores</h3>
+            <ul>
+                <li><strong>1° Geração (1946-1959):</strong> A tecnologia princial eram as <i>Válvulas eletrônicas</i>. Eram máquinas gigantescas que ocupavam salas inteiras, superaqueciam e consumiam muita energia. Destaque para o ENIAC (1946) e o UNIVAC.</li>
+                <li><strong>2° Geração (1959–1965):</strong> A tecnologia principal dessa época eram os <i>Transistores</i>. Substituíram as válvulas, tornando os equipamentos menores, mais rápidos e confiáveis. Surgiram linguagens de programação de alto nível (como COBOL e FORTRAN).</li>
+                <li><strong>3° Geração (1965–1975):</strong> A tecnologia principal eram os <i>Circuitos Integrados (Chips)</i>. Vários transistores foram reunidos em pequenas pastilhas de silício. Houve grande ganho de velocidade, redução de custos e surgimento dos primeiros sistemas operacionais.</li>
+                <li><strong>4° Geração (1975–1989):</strong> A tecnologia princial eram os <i>Microprocessadores.</i> Todo o processamento central foi integrado em um único chip (como o Intel 4004). Popularizou os computadores pessoais (PCs) com marcas como Apple e IBM, além do uso de mouses e interfaces gráficas.</li>
+                <li><strong>5° Geração (1989–Atual):</strong> As tecnologias princiais são <i>ULSI, Redes e IA.</i> Integração em escala ultragrande, internet global, smartphones, computação em nuvem, inteligência artificial e avanços iniciais na computação quântica.</li>
+            </ul>
     
+    <h2 id="clients">O que são <i>Clients</i></h2>
+    <p>Na Web, um <strong>Client</strong> é o programa que faz uma solicitação a um servidor. O navegador é um exemplo. Quando você digita o endereço de uma página, ele envia uma requisição HTTP para pedir o conteúdo. Depois de receber a resposta, o navegador interpreta o HTML e pode fazer novas requisições para carregar imagens, estilos e outros recursos da página.</p>
+
+    <h2 id="servers">o que são <i>Servers</i></h2>
+    <p>Os <strong>Servers</strong> são programas que recebem solicitações e enviam respostas. O termo também pode se referir à máquina que executa esse programa. Por exemplo, quando o navegador pede o arquivo index.html, o servidor pode devolver o arquivo solicitado. Se o recurso não for encontrado, o servidor pode responder com o código 404.</p>
+
+    <h2 id="estrutura-html">Como é uma estrutura básica de um HTML</h2>
+    <p>O <strong>HTML</strong> é a linguagem de marcação usada para estruturar páginas da Web. Um documento começa com <strong>!doctype html</strong> e tem um elemento principal, <html>. Dentro dele, o <head> reúne informações sobre a página, como o título que aparece na aba do navegador. O <body> contém o conteúdo da página, como títulos, parágrafos, imagens e listas.</p>
+
+    <h2 id="li-lo">Entendendo a diferença entre listas ordenadas e não ordenadas</h2>
+    <p>A lista ordenada, criada com <strong>ol</strong>, é usada quando a sequência dos itens importa, como nas etapas de um tutorial. A lista não ordenada, criada com <strong>ul</strong>, é usada quando os itens podem aparecer em qualquer ordem, como em uma lista de compras. Nos dois casos, cada item fica dentro de um elemento <strong>li</strong>. Por padrão, o navegador costuma exibir números na lista ordenada e marcadores na lista não ordenada.</p>
+
+    <hr />
+    <h2 id="referencias">Links de referências</h2>
+    <ul>
+        <li><a href="https://web.dio.me/track/formacao-html-web-developer">http://dio.me</a></li>
+        <li><a href="https://www.w3.orga/">http://w3c.org</a></li>
+        <li><a href="https://www.computerhistory.org/timeline/computers/?utm_source=chatgpt.com">https://www.computerhistory.org/timeline/computers/?utm_source=chatgpt.com</a></li>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works?utm_source=chatgpt.com">https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works?utm_source=chatgpt.com</a></li>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax?utm_source=chatgpt.com">https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax?utm_source=chatgpt.com</a></li>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/ol?utm_source=chatgpt.com">https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/ol?utm_source=chatgpt.com</a></li>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/ul?utm_source=chatgpt.com">https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/ul?utm_source=chatgpt.com</a></li>
+    </ul>
 </body>
 </html>
